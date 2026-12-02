@@ -1,0 +1,5 @@
+# libwebrtc
+
+## add Public source implementations
+
+- [webrtc::AsyncDnsResolver constructor](../../../core/libs/prx/libwebrtc/src/AsyncDnsResolver.cpp) (libwebrtc) - nothing is checked on the console; `Start` throws through `NotImplemented_nid_no_patch`, so no result ever holds addresses. The vtables are host tables in `api/async_dns_resolver.h` order with type-info 0. Adapted from [async_dns_resolver.cc](https://webrtc.googlesource.com/src/+/8d78f5de6c27b2c793039989ea381f1428fb0100/rtc_base/async_dns_resolver.cc), whose WebRTC notices and BSD licence head the file, the same at M125 and M134 (M127 not compared). The 192-byte layout assumes no `RTC_DCHECK_IS_ON`: vtable at 0, safety flag at 8, the 32-byte `State` (vtable, count at 8, guest `pthread_mutex_t` at 16, status at 24) at 16, the result at 24 (`addr_` at 32, `addresses_` at 120, `error_` at 144, written 0) and the callback at 160. A null or unwritable object throws before allocating. Closes when: `Start` resolves through the host and the layout is compared with the console.

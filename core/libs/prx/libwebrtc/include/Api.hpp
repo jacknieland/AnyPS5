@@ -83,6 +83,7 @@
 struct WebRtcVadInstance;
 #include "prx/libwebrtc/include/TaskQueueBase.hpp"
 #include "prx/libwebrtc/include/SequenceChecker.hpp"
+#include "prx/libwebrtc/include/AsyncDnsResolver.hpp"
 #include "prx/libwebrtc/include/VideoEncoderInfo.hpp"
 #include "prx/libwebrtc/include/PeerConnectionDependencies.hpp"
 #include "prx/libwebrtc/include/CallConfig.hpp"
@@ -268,7 +269,7 @@ void APS5_VABI _ZN6webrtc11field_trial25InitFieldTrialsFromStringEPKc_nid_postfi
 int APS5_VABI libwebrtcUnknown27(void);
 int APS5_VABI _ZN3rtc10SSLAdapter6CreateEPNS_6SocketE_nid_postfix(void);
 int APS5_VABI libwebrtcUnknown28(void);
-int APS5_VABI _ZN6webrtc16AsyncDnsResolverC1Ev_nid_postfix(void);
+void APS5_VABI _ZN6webrtc16AsyncDnsResolverC1Ev_nid_postfix(WebRtcAsyncDnsResolver* resolver);
 void APS5_VABI _ZN3rtc9CritScopeC1EPKNS_24RecursiveCriticalSectionE_nid_postfix(WebRtcCritScope* scope, const WebRtcRecursiveCriticalSection* section);
 void APS5_VABI _ZN3rtc9CritScopeD1Ev_nid_postfix(WebRtcCritScope* scope);
 void APS5_VABI _ZN3rtc24RecursiveCriticalSectionC1Ev_nid_postfix(WebRtcRecursiveCriticalSection* section);

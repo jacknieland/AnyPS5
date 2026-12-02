@@ -324,11 +324,6 @@ int APS5_VABI libwebrtcUnknown28(void) {
     return 0;
 }
 
-int APS5_VABI _ZN6webrtc16AsyncDnsResolverC1Ev_nid_postfix(void) {
-    NotImplemented_nid_no_patch(__func__);
-    return 0;
-}
-
 APS5_EXPORT("uBpjHIuzumQ", libwebrtcUnknown29);
 int APS5_VABI libwebrtcUnknown29(void) {
     NotImplemented_nid_no_patch("uBpjHIuzumQ");
